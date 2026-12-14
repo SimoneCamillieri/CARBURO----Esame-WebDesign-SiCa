@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modelli – Carburo</title>
+  <meta name="Descrizione" content='Tutte le auto elettriche a batteria dal 1900 a oggi.'>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="intestazione">
+    <div class="container barra">
+      <a class="logo" href="home.html">CARBURO</a>
+      <button class="bottone-menu" id="bottone-menu" type="button">Menu</button>
+      <nav class="menu" id="menu">
+        <a href="modelli.html" class="attivo">Modelli</a>
+        <a href="come-funziona.html">Come funziona</a>
+        <a href="la-storia.html">La storia</a>
+        <a href="il-progetto.html">Il progetto</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="testata">
+    <div class="container">
+      <p class="briciole"><a href="index.html">Home</a> › Modelli</p>
+      <h1>Modelli</h1>
+      <p>Tutte le auto elettriche a batteria, dal 1900 a oggi. L'archivio è pensato per crescere: qui trovi i primi esemplari e quelli di oggi.</p>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="container">
+
+        <form class="filtri" onsubmit="return false">
+          <div>
+            <label for="filtro-marca">Marca</label>
+            <select id="filtro-marca">
+              <option value="">Tutte le marche</option>
+            <option value="Anderson (Detroit Electric)">Anderson (Detroit Electric)</option>
+            <option value="CITA (Jenatzy)">CITA (Jenatzy)</option>
+            <option value="Fiat">Fiat</option>
+            <option value="General Motors">General Motors</option>
+            <option value="Hyundai">Hyundai</option>
+            <option value="Lohner">Lohner</option>
+            <option value="Renault">Renault</option>
+            <option value="Tesla">Tesla</option>
+            </select>
+          </div>
+          <div>
+            <label for="filtro-tipo">Tipo</label>
+            <select id="filtro-tipo">
+              <option value="">Tutti i tipi</option>
+            <option value="Auto da record">Auto da record</option>
+            <option value="Carrozza urbana">Carrozza urbana</option>
+            <option value="City car">City car</option>
+            <option value="Coupé sportiva">Coupé sportiva</option>
+            <option value="Crossover">Crossover</option>
+            </select>
+          </div>
+          <div>
+            <label for="filtro-epoca">Epoca</label>
+            <select id="filtro-epoca">
+              <option value="">Tutte le epoche</option>
+            <option value="1900–1920">1900–1920</option>
+            <option value="1990–2000">1990–2000</option>
+            <option value="2000–2010">2000–2010</option>
+            <option value="2010–oggi">2010–oggi</option>
+            </select>
+          </div>
+          <div>
+            <label for="filtro-batteria">Batteria</label>
+            <select id="filtro-batteria">
+              <option value="">Tutte le batterie</option>
+            <option value="Litio">Litio</option>
+            <option value="Piombo">Piombo</option>
+            </select>
+          </div>
+          <div>
+            <label for="ordine">Ordina per</label>
+            <select id="ordine">
+              <option value="anno">Anno</option>
+              <option value="autonomia">Autonomia</option>
+            </select>
+          </div>
+        </form>
+
+        <p class="conteggio" id="conteggio">8 modelli</p>
+
+        <div class="griglia4" id="lista-modelli">
+        <a class="card" href="scheda-la-jamais-contente.html" data-marca="CITA (Jenatzy)" data-tipo="Auto da record" data-epoca="1900–1920" data-batteria="Piombo" data-anno="1899" data-autonomia="">
+          <img src="img/la-jamais-contente.jpg" alt="La Jamais Contente di Jenatzy, 1899">
+          <div class="card-testo">
+            <span class="etichetta">1900–1920</span>
+            <h3>La Jamais Contente · 1899</h3>
+            <p>Batteria: piombo<br>Autonomia: n.d. (auto da record)</p>
+          </div>
+        </a>
+        <a class="card" href="scheda-lohner-porsche.html" data-marca="Lohner" data-tipo="Carrozza urbana" data-epoca="1900–1920" data-batteria="Piombo" data-anno="1900" data-autonomia="50">
+          <img src="img/lohner-porsche.jpg" alt="Lohner-Porsche presentata a Parigi nel 1900">
+          <div class="card-testo">
+            <span class="etichetta">1900–1920</span>
+            <h3>Lohner-Porsche · 1900</h3>
+            <p>Batteria: piombo<br>Autonomia: circa 50 km</p>
+          </div>
+        </a>
+        <a class="card" href="scheda-detroit-electric.html" data-marca="Anderson (Detroit Electric)" data-tipo="Carrozza urbana" data-epoca="1900–1920" data-batteria="Piombo" data-anno="1907" data-autonomia="130">
+          <img src="img/detroit-electric.jpg" alt="Detroit Electric d'epoca">
+          <div class="card-testo">
+            <span class="etichetta">1900–1920</span>
+            <h3>Detroit Electric · 1907</h3>
+            <p>Batteria: piombo<br>Autonomia: circa 130 km</p>
+          </div>
+        </a>
+        <a class="card" href="scheda-gm-ev1.html" data-marca="General Motors" data-tipo="Coupé sportiva" data-epoca="1990–2000" data-batteria="Piombo" data-anno="1996" data-autonomia="120">
+          <img src="img/gm-ev1.jpg" alt="General Motors EV1 di profilo">
+          <div class="card-testo">
+            <span class="etichetta">1990–2000</span>
+            <h3>GM EV1 · 1996</h3>
+            <p>Batteria: piombo · 16,5 kWh<br>Autonomia: circa 90–150 km</p>
+          </div>
+        </a>
+        <a class="card" href="scheda-tesla-roadster.html" data-marca="Tesla" data-tipo="Coupé sportiva" data-epoca="2000–2010" data-batteria="Litio" data-anno="2008" data-autonomia="390">
+          <img src="img/tesla-roadster.jpg" alt="Tesla Roadster prima serie">
+          <div class="card-testo">
+            <span class="etichetta">2000–2010</span>
+            <h3>Tesla Roadster · 2008</h3>
+            <p>Batteria: litio · 53 kWh<br>Autonomia: circa 390 km</p>
+          </div>
+        </a>
+        <a class="card" href="scheda-fiat-500e.html" data-marca="Fiat" data-tipo="City car" data-epoca="2010–oggi" data-batteria="Litio" data-anno="2020" data-autonomia="320">
+          <img src="img/fiat-500e.jpg" alt="Fiat 500e in un centro storico">
+          <div class="card-testo">
+            <span class="etichetta">2010–oggi</span>
+            <h3>Fiat 500e · 2020</h3>
+            <p>Batteria: litio · 42 kWh<br>Autonomia: circa 320 km</p>
+          </div>
+        </a>
+        <a class="card" href="scheda-hyundai-ioniq-5.html" data-marca="Hyundai" data-tipo="Crossover" data-epoca="2010–oggi" data-batteria="Litio" data-anno="2021" data-autonomia="480">
+          <img src="img/hyundai-ioniq-5.jpg" alt="Hyundai Ioniq 5 di tre quarti">
+          <div class="card-testo">
+            <span class="etichetta">2010–oggi</span>
+            <h3>Hyundai Ioniq 5 · 2021</h3>
+            <p>Batteria: litio · 72,6 kWh<br>Autonomia: circa 480 km</p>
+          </div>
+        </a>
+        <a class="card" href="scheda-renault-5-e-tech.html" data-marca="Renault" data-tipo="City car" data-epoca="2010–oggi" data-batteria="Litio" data-anno="2024" data-autonomia="410">
+          <img src="img/renault-5-e-tech.jpg" alt="Renault 5 E-Tech di tre quarti anteriore">
+          <div class="card-testo">
+            <span class="etichetta">2010–oggi</span>
+            <h3>Renault 5 E-Tech · 2024</h3>
+            <p>Batteria: litio · 52 kWh<br>Autonomia: circa 410 km</p>
+          </div>
+        </a>
+        </div>
+        <p class="nessuno" id="nessuno">Nessun modello corrisponde ai filtri scelti.</p>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="piede">
+    <div class="container">
+      <div class="piede-griglia">
+        <div>
+          <a class="logo" href="index.html">CARBURO</a>
+          <p>Sito informativo sull'auto elettrica.</p>
+        </div>
+        <nav>
+        <a href="modelli.html">Modelli</a>
+        <a href="come-funziona.html">Come funziona</a>
+        <a href="la-storia.html">La storia</a>
+        <a href="il-progetto.html">Il progetto</a>
+        </nav>
+      </div>
+      <p class="copyright">© 2026 Carburo · Progetto di Web Design</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Il progetto – Carburo</title>
+  <meta name="Descrizione" content='Il criterio del sito, cosa entra e cosa resta fuori, fonti dei dati, autore e contatti.'>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="intestazione">
+    <div class="container barra">
+      <a class="logo" href="home.html">CARBURO</a>
+      <button class="bottone-menu" id="bottone-menu" type="button">Menu</button>
+      <nav class="menu" id="menu">
+        <a href="modelli.html">Modelli</a>
+        <a href="come-funziona.html">Come funziona</a>
+        <a href="la-storia.html">La storia</a>
+        <a href="il-progetto.html" class="attivo">Il progetto</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="testata">
+    <div class="container">
+      <p class="briciole"><a href="index.html">Home</a> › Il progetto</p>
+      <h1>Il progetto</h1>
+      <p>Il criterio del sito, cosa entra e cosa resta fuori, da dove vengono i dati.</p>
+    </div>
+  </div>
+
+  <main>
+
+    <section>
+      <div class="container testo-lungo">
+        <h2>Il criterio</h2>
+        <p>Carburo racconta come funziona l'auto elettrica attraverso i modelli che l'hanno fatta, dal 1900 a oggi. Ogni modello ha una scheda con gli stessi attributi, così si possono confrontare auto di epoche diverse; i temi spiegano ciò che accomuna più modelli.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Cosa entra e cosa resta fuori</h2>
+        <div class="due-colonne">
+          <div class="riquadro">
+            <h3>Cosa entra</h3>
+            <ul>
+              <li>Auto elettriche a batteria, da strada</li>
+              <li>Modelli di ogni epoca, dal 1900 a oggi</li>
+              <li>Temi che attraversano più modelli</li>
+            </ul>
+          </div>
+          <div class="riquadro">
+            <h3>Cosa resta fuori</h3>
+            <ul>
+              <li>Auto ibride</li>
+              <li>Auto da corsa</li>
+              <li>Attualità</li>
+              <li>Eventi</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Fonti dei dati e come leggere la scheda</h2>
+        <div class="testo-lungo">
+          <p>I dati tecnici provengono da schede dei costruttori, archivi storici e musei; per i modelli più antichi alcuni valori sono approssimati e indicati con «circa». Ogni scheda segue lo stesso schema:</p>
+        </div>
+        <div class="attributi">
+          <div>Anno e paese</div>
+          <div>Costruttore</div>
+          <div>Tipo di batteria</div>
+          <div>Capacità</div>
+          <div>Autonomia</div>
+          <div>Potenza e velocità massima</div>
+          <div>Ricarica</div>
+          <div>Posizione del motore</div>
+          <div>Segmento</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Autore e contatti</h2>
+        <div class="due-colonne">
+          <div class="riquadro">
+            <div class="persona">
+              <img src="img/autore.jpg" alt="Ritratto dell'autore">
+              <div>
+                <h3>Simone Camillieri</h3>
+                <p>Progetto, design e contenuti</p>
+              </div>
+            </div>
+            <p style="margin-top:20px">Email: redazione@carburo.example</p>
+            <p style="margin-top:20px">IG: Carburo-E</p>
+            <p style="margin-top:20px">FB: Carburo-E
+            <p style="margin-top:20px">Tel: +12 234 567 8910</p> 
+            </p>
+
+          </div>
+          <div class="riquadro">
+            <h3>Dacci la tua opinione!</h3>
+            <form class="modulo" action="mailto:redazione@carburo.example" method="post" enctype="text/plain">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email">
+              <label for="messaggio">Messaggio</label>
+              <textarea id="messaggio" name="messaggio" rows="4"></textarea>
+              <button class="bottone verde" type="submit">Invia messaggio</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="piede">
+    <div class="container">
+      <div class="piede-griglia">
+        <div>
+          <a class="logo" href="index.html">CARBURO</a>
+          <p>Sito informativo sull'auto elettrica.</p>
+        </div>
+        <nav>
+        <a href="modelli.html">Modelli</a>
+        <a href="come-funziona.html">Come funziona</a>
+        <a href="la-storia.html">La storia</a>
+        <a href="il-progetto.html">Il progetto</a>
+        </nav>
+      </div>
+      <p class="copyright">© 2026 Carburo · Progetto di Web Design</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

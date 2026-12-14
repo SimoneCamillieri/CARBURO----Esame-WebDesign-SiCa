@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confronta modelli – Carburo</title>
+  <meta name="description" content='Confronta fino a tre modelli sugli stessi attributi.'>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .selettori { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px; }
+    .selettori label { display: block; font-size: 13px; color: #9a9aa4; margin-bottom: 4px; }
+    .selettori select { width: 100%; height: 46px; background: #141414; color: #f5f5f5; border: 1px solid #2b2b2b; border-radius: 10px; padding: 0 10px; font-size: 15px; }
+    @media (max-width: 600px) { .selettori { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <header class="intestazione">
+    <div class="container barra">
+      <a class="logo" href="home.html">CARBURO</a>
+      <button class="bottone-menu" id="bottone-menu" type="button">Menu</button>
+      <nav class="menu" id="menu">
+        <a href="modelli.html" class="attivo">Modelli</a>
+        <a href="come-funziona.html">Come funziona</a>
+        <a href="la-storia.html">La storia</a>
+        <a href="il-progetto.html">Il progetto</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="testata">
+    <div class="container">
+      <p class="briciole"><a href="index.html">Home</a> › <a href="modelli.html">Modelli</a> › Confronta</p>
+      <h1>Confronta</h1>
+      <p>Fino a tre modelli fianco a fianco, sugli stessi attributi della scheda tipo: valgono per un'auto del 1996 come per una del 2024.</p>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="container">
+
+        <div class="selettori">
+        <div>
+          <label for="scelta1">Primo modello</label>
+          <select id="scelta1">
+            <option value="jc">La Jamais Contente · 1899</option>
+            <option value="lp">Lohner-Porsche · 1900</option>
+            <option value="de">Detroit Electric · 1907</option>
+            <option value="ev">GM EV1 · 1996</option>
+            <option value="tr">Tesla Roadster · 2008</option>
+            <option value="fe">Fiat 500e · 2020</option>
+            <option value="io">Hyundai Ioniq 5 · 2021</option>
+            <option value="r5">Renault 5 E-Tech · 2024</option>
+          </select>
+        </div>
+        <div>
+          <label for="scelta2">Secondo modello</label>
+          <select id="scelta2">
+            <option value="jc">La Jamais Contente · 1899</option>
+            <option value="lp">Lohner-Porsche · 1900</option>
+            <option value="de">Detroit Electric · 1907</option>
+            <option value="ev">GM EV1 · 1996</option>
+            <option value="tr">Tesla Roadster · 2008</option>
+            <option value="fe">Fiat 500e · 2020</option>
+            <option value="io">Hyundai Ioniq 5 · 2021</option>
+            <option value="r5">Renault 5 E-Tech · 2024</option>
+          </select>
+        </div>
+        <div>
+          <label for="scelta3">Terzo modello</label>
+          <select id="scelta3">
+            <option value="jc">La Jamais Contente · 1899</option>
+            <option value="lp">Lohner-Porsche · 1900</option>
+            <option value="de">Detroit Electric · 1907</option>
+            <option value="ev">GM EV1 · 1996</option>
+            <option value="tr">Tesla Roadster · 2008</option>
+            <option value="fe">Fiat 500e · 2020</option>
+            <option value="io">Hyundai Ioniq 5 · 2021</option>
+            <option value="r5">Renault 5 E-Tech · 2024</option>
+          </select>
+        </div>
+        </div>
+
+        <div class="tabella-scorri">
+          <table>
+            <thead>
+              <tr>
+                <th></th>
+                <td class="jc"><img src="img/la-jamais-contente.jpg" alt="La Jamais Contente di Jenatzy, 1899">La Jamais Contente · 1899</td>
+                <td class="lp"><img src="img/lohner-porsche.jpg" alt="Lohner-Porsche presentata a Parigi nel 1900">Lohner-Porsche · 1900</td>
+                <td class="de"><img src="img/detroit-electric.jpg" alt="Detroit Electric d'epoca">Detroit Electric · 1907</td>
+                <td class="ev"><img src="img/gm-ev1.jpg" alt="General Motors EV1 di profilo">GM EV1 · 1996</td>
+                <td class="tr"><img src="img/tesla-roadster.jpg" alt="Tesla Roadster prima serie">Tesla Roadster · 2008</td>
+                <td class="fe"><img src="img/fiat-500e.jpg" alt="Fiat 500e in un centro storico">Fiat 500e · 2020</td>
+                <td class="io"><img src="img/hyundai-ioniq-5.jpg" alt="Hyundai Ioniq 5 di tre quarti">Hyundai Ioniq 5 · 2021</td>
+                <td class="r5"><img src="img/renault-5-e-tech.jpg" alt="Renault 5 E-Tech di tre quarti anteriore">Renault 5 E-Tech · 2024</td>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Anno e paese</th>
+                <td class="jc">1899 · Francia</td>
+                <td class="lp">1900 · Austria</td>
+                <td class="de">1907 · Stati Uniti</td>
+                <td class="ev">1996 · Stati Uniti</td>
+                <td class="tr">2008 · Stati Uniti</td>
+                <td class="fe">2020 · Italia</td>
+                <td class="io">2021 · Corea del Sud</td>
+                <td class="r5">2024 · Francia</td>
+              </tr>
+              <tr>
+                <th>Costruttore</th>
+                <td class="jc">CITA (Jenatzy)</td>
+                <td class="lp">Jacob Lohner &amp; Co. (Vienna)</td>
+                <td class="de">Anderson Electric Car Company</td>
+                <td class="ev">General Motors</td>
+                <td class="tr">Tesla Motors</td>
+                <td class="fe">Fiat (gruppo Stellantis)</td>
+                <td class="io">Hyundai Motor Company</td>
+                <td class="r5">Renault</td>
+              </tr>
+              <tr>
+                <th>Tipo di batteria</th>
+                <td class="jc">Piombo-acido</td>
+                <td class="lp">Piombo-acido</td>
+                <td class="de">Piombo-acido</td>
+                <td class="ev">Piombo-acido</td>
+                <td class="tr">Ioni di litio</td>
+                <td class="fe">Ioni di litio</td>
+                <td class="io">Ioni di litio</td>
+                <td class="r5">Ioni di litio</td>
+              </tr>
+              <tr>
+                <th>Capacità</th>
+                <td class="jc">n.d.</td>
+                <td class="lp">n.d.</td>
+                <td class="de">n.d.</td>
+                <td class="ev">16,5 kWh</td>
+                <td class="tr">53 kWh</td>
+                <td class="fe">42 kWh</td>
+                <td class="io">72,6 kWh (al lancio)</td>
+                <td class="r5">52 kWh</td>
+              </tr>
+              <tr>
+                <th>Autonomia</th>
+                <td class="jc">n.d. (auto da record)</td>
+                <td class="lp">circa 50 km</td>
+                <td class="de">circa 130 km</td>
+                <td class="ev">circa 90–150 km</td>
+                <td class="tr">circa 390 km (EPA)</td>
+                <td class="fe">circa 320 km (WLTP)</td>
+                <td class="io">circa 480 km (WLTP)</td>
+                <td class="r5">circa 410 km (WLTP)</td>
+              </tr>
+              <tr>
+                <th>Potenza e velocità massima</th>
+                <td class="jc">circa 50 kW · 105,9 km/h (record 1899)</td>
+                <td class="lp">n.d. · circa 50 km/h</td>
+                <td class="de">n.d. · circa 30 km/h</td>
+                <td class="ev">102 kW (137 CV) · 129 km/h (limitata)</td>
+                <td class="tr">215 kW (288 CV) · 201 km/h (limitata)</td>
+                <td class="fe">87 kW (118 CV) · 150 km/h</td>
+                <td class="io">160 kW (217 CV) · 185 km/h</td>
+                <td class="r5">110 kW (150 CV) · 150 km/h</td>
+              </tr>
+              <tr>
+                <th>Ricarica</th>
+                <td class="jc">n.d.</td>
+                <td class="lp">n.d.</td>
+                <td class="de">In garage, di notte (tempi n.d.)</td>
+                <td class="ev">Induttiva, circa 5–8 ore</td>
+                <td class="tr">CA, circa 4 ore</td>
+                <td class="fe">DC fino a 85 kW · 0–80% in circa 35 min</td>
+                <td class="io">DC fino a 350 kW · 10–80% in circa 18 min</td>
+                <td class="r5">DC fino a 100 kW · 15–80% in circa 30 min</td>
+              </tr>
+              <tr>
+                <th>Posizione del motore</th>
+                <td class="jc">Posteriore</td>
+                <td class="lp">Nei mozzi delle ruote anteriori</td>
+                <td class="de">n.d.</td>
+                <td class="ev">Anteriore</td>
+                <td class="tr">Posteriore</td>
+                <td class="fe">Anteriore</td>
+                <td class="io">Posteriore (o doppio, trazione integrale)</td>
+                <td class="r5">Anteriore</td>
+              </tr>
+              <tr>
+                <th>Segmento</th>
+                <td class="jc">Auto da record</td>
+                <td class="lp">Carrozza elettrica</td>
+                <td class="de">Berlina/coupé urbana</td>
+                <td class="ev">Coupé a due posti</td>
+                <td class="tr">Sportiva a due posti</td>
+                <td class="fe">A (city car)</td>
+                <td class="io">C (crossover)</td>
+                <td class="r5">B (city car)</td>
+              </tr>
+              <tr>
+                <th></th>
+                <td class="jc"><a class="bottone bordo" href="scheda-la-jamais-contente.html">Apri la scheda</a></td>
+                <td class="lp"><a class="bottone bordo" href="scheda-lohner-porsche.html">Apri la scheda</a></td>
+                <td class="de"><a class="bottone bordo" href="scheda-detroit-electric.html">Apri la scheda</a></td>
+                <td class="ev"><a class="bottone bordo" href="scheda-gm-ev1.html">Apri la scheda</a></td>
+                <td class="tr"><a class="bottone bordo" href="scheda-tesla-roadster.html">Apri la scheda</a></td>
+                <td class="fe"><a class="bottone bordo" href="scheda-fiat-500e.html">Apri la scheda</a></td>
+                <td class="io"><a class="bottone bordo" href="scheda-hyundai-ioniq-5.html">Apri la scheda</a></td>
+                <td class="r5"><a class="bottone bordo" href="scheda-renault-5-e-tech.html">Apri la scheda</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="piede">
+    <div class="container">
+      <div class="piede-griglia">
+        <div>
+          <a class="logo" href="index.html">CARBURO</a>
+          <p>Sito informativo sull'auto elettrica.</p>
+        </div>
+        <nav>
+        <a href="modelli.html">Modelli</a>
+        <a href="come-funziona.html">Come funziona</a>
+        <a href="la-storia.html">La storia</a>
+        <a href="il-progetto.html">Il progetto</a>
+        </nav>
+      </div>
+      <p class="copyright">© 2026 Carburo · Progetto di Web Design</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // La tabella contiene già le 8 colonne: questo codice mostra solo le 3 scelte.
+    var tutti = ["jc", "lp", "de", "ev", "tr", "fe", "io", "r5"];
+
+    function aggiorna() {
+      var scelti = [
+        document.getElementById("scelta1").value,
+        document.getElementById("scelta2").value,
+        document.getElementById("scelta3").value
+      ];
+
+      for (var i = 0; i < tutti.length; i++) {
+        var celle = document.getElementsByClassName(tutti[i]);
+        var mostra = scelti.indexOf(tutti[i]) !== -1;
+        for (var j = 0; j < celle.length; j++) {
+          if (mostra) {
+            celle[j].style.display = "table-cell";
+          } else {
+            celle[j].style.display = "none";
+          }
+        }
+      }
+    }
+
+    // Modelli mostrati all'apertura
+    document.getElementById("scelta1").value = "ev";
+    document.getElementById("scelta2").value = "tr";
+    document.getElementById("scelta3").value = "r5";
+
+    document.getElementById("scelta1").onchange = aggiorna;
+    document.getElementById("scelta2").onchange = aggiorna;
+    document.getElementById("scelta3").onchange = aggiorna;
+    aggiorna();
+  </script>
+</body>
+</html>
